@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-28T10:19:12.324257+00:00",
+  "refreshed_at": "2026-11-29T10:16:54.675135+00:00",
   "source_note": "Google News RSS is used for discovery. Items older than 180 days and results without a configured competitor-name match are excluded. Verify important signals through an official source or credible publication.",
   "feed_errors": [],
   "filter_summary": {
@@ -7,11 +7,49 @@
     "dropped_old_existing_items": 2,
     "dropped_existing_items_without_valid_dates": 0,
     "dropped_unmatched_existing_items": 0,
-    "skipped_old_feed_items": 164,
-    "skipped_unmatched_feed_items": 110,
+    "skipped_old_feed_items": 193,
+    "skipped_unmatched_feed_items": 157,
     "skipped_feed_items_with_invalid_dates": 0
   },
   "items": [
+    {
+      "id": "7366d38c4950046de85a",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "SAP Reportedly Plans 10,000 Job Cuts as AI Restructuring Hits Workforce - Cloudflare (NYSE:NET), SAP (NYS - Benzinga",
+      "summary": "SAP Reportedly Plans 10,000 Job Cuts as AI Restructuring Hits Workforce - Cloudflare (NYSE:NET), SAP (NYS Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXdfUHZRdXBMZ3JVNHVRSHU1M1A2MjEwM3MwUGJMUGVtRHRCeEtyTnV1aTVvd01McGdqbkE0N0pCRUd3S01Yb1JSUko1UFJsTFMzZzhCVVhLSVk3U2xzVEh1SWp1RzVISmgxMWt3QndlNTZyUkZ0WGtmR1Zxdkh5WXJXTjNtR1Baa19lc3NmYw?oc=5",
+      "publisher": "Benzinga",
+      "published_at": "2026-11-29T06:30:15+00:00",
+      "signal_types": [
+        "layoffs_and_restructuring"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-11-29T10:16:54.675135+00:00"
+    },
+    {
+      "id": "e2f698f90d2af45542ee",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring - Exchange4Media",
+      "summary": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring Exchange4Media",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3BrM0dobFJVQ0JsTGYyUXgyb25WN2ZoRFcybDNkQmZIaHRyeWF6cWtscmRpR19mRGlIclpKeTZpNktrMDRZQkMzamw0QndodGFJbThOY0sxSF9Xc0RQa3FUX3B5U2loNDM0eTRaSXcxVHpMeU9yNFVBSmF6VzM2ZkZqMUV3MXg4U2tCZzNzTVNQNWJ3VnVwTjJoTU5Sd2NsVFRqRjBFdkgxSTBEazNnOFlVdFBuMG9fczJQWHk1SnRuLThldmRud2IxbUd1UjlLMERlV3VKVWQ?oc=5",
+      "publisher": "Exchange4Media",
+      "published_at": "2026-11-28T10:31:08+00:00",
+      "signal_types": [
+        "layoffs_and_restructuring"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-11-29T10:16:54.675135+00:00"
+    },
     {
       "id": "3824aba1e64b2f79c07e",
       "competitor_id": "eightfold",
@@ -29,7 +67,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Eightfold",
-      "first_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "first_seen_at": "2026-11-28T10:19:12.324257+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "85cc524263f93153aeaf",
@@ -48,7 +87,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Eightfold",
-      "first_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "first_seen_at": "2026-11-28T10:19:12.324257+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "882566bade3c40dd31db",
@@ -68,7 +108,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "46c29db123d46405e1eb",
@@ -218,7 +258,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-19T10:16:09.099968+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "5b1181ac8fcf05b760b0",
@@ -386,7 +426,7 @@
       "summary": "At Nepal tax awards, finance minister raises low investment paradox The Kathmandu Post",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUlnQTdUNmFOTndkZ0ZlQ2oxQmJadGVoUWJOTUgzZ2s4Q2RERk1RV1h5VTZoYzQ0WlZYcFNmRXowWFJrTGt1WmNaRWR4bmNsVXEwenlPR2Q5blVqMnFSeEFkdFBNOGhGX1A2clVPNzZFRFVyeTJJMlBrcDVfenI5RW80SkRVbEhHSkxsVEhJcTQ0UzR3dFlHNnVyU0c5REN5dXpsSnVnOVpTa2NIV0E?oc=5",
       "publisher": "The Kathmandu Post",
-      "published_at": "2026-11-18T00:49:25+00:00",
+      "published_at": "2026-11-18T08:00:00+00:00",
       "signal_types": [
         "general_competitor_news"
       ],
@@ -395,7 +435,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "e22cf4a64e84bc57faa6",
@@ -586,7 +626,14 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-13T09:28:10.113935+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "additional_sources": [
+        {
+          "title": "Review Candidates 50% Faster in Workday Recruiting - Workday Blog",
+          "publisher": "Workday Blog",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYnNSdG1FcEs2N2JyVjhLamExSVVRSXFfY0xoTHhidk52X1l5bGxOMTFpODVqYW5hSjRKcVh6Rkp3RDF3ZnotcWkxUzQ3STd2N3ZVOHJVRGFvS0ZOUk9XNzQxZlF4RzFGRlNhNTdaM1A0ejVNM1Z3cXhET3pScnNXS0ZMSmxuRUo4YlE?oc=5"
+        }
+      ]
     },
     {
       "id": "47d0e48d19649446fb30",
@@ -606,7 +653,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-16T09:34:08.356937+00:00",
-      "last_seen_at": "2026-11-26T10:48:58.354417+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "fabc1677f47601ed4c18",
@@ -903,7 +950,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "0092432d033849d4ef58",
@@ -963,7 +1010,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "e7ae0a679f7addd8ef4e",
@@ -1040,7 +1087,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Workday",
-      "first_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "85be582165850df1ab1b",
@@ -1060,7 +1108,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "e29c08f9e4aa8aa39064",
@@ -1218,7 +1266,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "3bafdd416ae4b67e00ce",
@@ -1376,7 +1424,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "0097f1899321639e7b2f",
@@ -1396,7 +1444,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "cee6caf59d229ddfd07b",
@@ -1416,7 +1464,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "1ad5969d30dcfa059720",
@@ -1499,6 +1547,25 @@
       "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
     },
     {
+      "id": "a15445904a72bda26006",
+      "competitor_id": "workday_paradox",
+      "competitor": "Workday / Paradox",
+      "group": "core",
+      "title": "Workday Global Workforce Report: AI Is Rewriting Jobs More Than It's Cutting Them - Yahoo Finance",
+      "summary": "Workday Global Workforce Report: AI Is Rewriting Jobs More Than It's Cutting Them Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOanRtS1BOcDRQVjNSVnI0cGk0ZVdaNDlBS2pYN0JUbUNRUnBFVXN2ZTFPRFZYWjRfZl9sX3FUX3RvMnM5X29QVmotSEdramZfdHhDaXhweFNiRUNxMlhQRlZPQmdQTVJ6cmtIeHlmRmM5OHlpV0ZXRUFkQm5ac2kxeGFnTXVuYnpaVDBjMndfOHhROUh2UTNfSk9xbFJacW8?oc=5",
+      "publisher": "Yahoo Finance",
+      "published_at": "2026-10-05T07:00:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Workday",
+      "first_seen_at": "2026-11-29T10:16:54.675135+00:00"
+    },
+    {
       "id": "3e711ce9ee9f815a1b02",
       "competitor_id": "workday_paradox",
       "competitor": "Workday / Paradox",
@@ -1516,7 +1583,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "c4c080f08415ee7d6a7c",
@@ -1575,7 +1642,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Workday",
-      "first_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "150787a8c5f9432f5c71",
@@ -1595,7 +1663,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "e4c03eb0275003ece8a2",
@@ -1635,7 +1703,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "e0c0653fe1d23a2f1588",
@@ -1655,7 +1723,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-16T09:34:08.356937+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "cbcb81842a73dd1f13a2",
@@ -1675,7 +1743,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "f2b69ae960a651c65ada",
@@ -1695,7 +1763,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00",
       "additional_sources": [
         {
           "title": "Workday Named a Leader in Inaugural 2026 Gartner® Magic Quadrant™ for Workforce Management Technology - Workday",
@@ -1741,7 +1809,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "705b81eeb931e2f4253f",
@@ -1801,7 +1869,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "087e142e0bc6929b43bc",
@@ -1824,6 +1892,25 @@
       "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
     },
     {
+      "id": "413cab48e6f6a1244d1a",
+      "competitor_id": "workday_paradox",
+      "competitor": "Workday / Paradox",
+      "group": "core",
+      "title": "Thailand's Growth Paradox: Investment and Exports Boom, but Prosperity Lags - Nation Thailand",
+      "summary": "Thailand's Growth Paradox: Investment and Exports Boom, but Prosperity Lags Nation Thailand",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vbDNiRWlUaEdKakJ5OWxfaUtzWlZ5YjRjdEdwTVdZaHRPUlNkWE0tTDJzV3ZMZXlZQTQyS2hWbE1sQ09BejJjbE1HaWw2eEVsWk9sSF9Fdk1oZm9ENEVidVdsaDRwaTZ2MkFJWlVKTQ?oc=5",
+      "publisher": "Nation Thailand",
+      "published_at": "2026-09-07T07:00:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Paradox",
+      "first_seen_at": "2026-11-29T10:16:54.675135+00:00"
+    },
+    {
       "id": "904522d8f318c85aa201",
       "competitor_id": "ripplehire",
       "competitor": "RippleHire",
@@ -1841,7 +1928,7 @@
       "review_status": "pending",
       "first_seen_at": "2026-11-12T12:20:47.223095+00:00",
       "matched_term": "RippleHire",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "4486fdfedc51d5cd9c0b",
@@ -1861,7 +1948,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "4a6d3793e2379316d0bc",
@@ -1880,7 +1967,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Paradox",
-      "first_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "26ec318228ac8e071d8b",
@@ -1900,7 +1988,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "1639710f3fa090552fab",
@@ -1920,7 +2008,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "845b859824d9a9f8d696",
@@ -1940,7 +2028,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "f924b6c3e6b3b3a1414a",
@@ -1960,7 +2048,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "50fdda7cf7b68e798e31",
@@ -2000,7 +2088,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "13e01c9bebc3200a232a",
@@ -2020,7 +2108,7 @@
       "review_status": "pending",
       "matched_term": "Workstream",
       "first_seen_at": "2026-11-19T10:16:09.099968+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "582e7c8b714e787b583f",
@@ -2040,7 +2128,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "508fa78bc9f3bb44507f",
@@ -2060,7 +2148,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "49fe03fac62298bd2092",
@@ -2080,7 +2168,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "892cd5c151c191babd72",
@@ -2100,7 +2188,7 @@
       "review_status": "pending",
       "matched_term": "Fountain",
       "first_seen_at": "2026-11-25T11:12:35.148192+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "d52c751bdfea3a03c11c",
@@ -2245,7 +2333,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "a9ca2bdb5b7a228ff63a",
@@ -2265,7 +2353,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "95fa42c6cb606b0a67a8",
@@ -2285,7 +2373,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "20e4ca3cd399169ab5a3",
@@ -2305,7 +2393,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "134a802d3d71fc117afe",
@@ -2445,7 +2533,7 @@
       "review_status": "pending",
       "matched_term": "Fountain",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "02b62b683479f95bb592",
@@ -2465,7 +2553,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "5d078c05b8b715695b56",
@@ -2485,7 +2573,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "202125f21ca192dd5479",
@@ -2505,7 +2593,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "95a069256ade1c5ca000",
@@ -2525,7 +2613,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "8e5d280f3470a60cae3d",
@@ -2545,7 +2633,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "fef3c15be3b2336d4400",
@@ -2565,7 +2653,26 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
+    },
+    {
+      "id": "bab048af8594266e8210",
+      "competitor_id": "workday_paradox",
+      "competitor": "Workday / Paradox",
+      "group": "core",
+      "title": "Medix Technology Joins as a Staffing Partner within the Workday Service Partner Program - Business Wire",
+      "summary": "Medix Technology Joins as a Staffing Partner within the Workday Service Partner Program Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObGZBUDVXRVpoTnR5ZzhoTG83NGFFblN0SVo3X0duSGRZNVlHUExlalJpM2pWVm1OUktkS0o3bjMyWkhKSmx2enNPZjl1RkFQTWRsdXlteE1aY3VzY3NRd1ZySEllRG9DdVZKNW5FaXZXV3ZXYjBRTTIyRjk3TGw2eF8xc19CNHMwUXZsa2ZHMUk2aUNMWUxjdVdrZDEyMDVZcndyZWdrQzNYaFRORUdYQ1NzQzlfUzY2VjNSQUVsN3VQLV95RGVKWG5RaFpYM0hwLXdIbDdlemc5NWtn?oc=5",
+      "publisher": "Business Wire",
+      "published_at": "2026-06-23T07:00:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Workday",
+      "first_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "7bfcd7707d60317651a3",
@@ -2585,7 +2692,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "c01f6e68a9a58255223a",
@@ -2605,7 +2712,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "c8fb81ba286d5a991e33",
@@ -2685,7 +2792,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-26T10:48:58.354417+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "cbf04d0a0d71cfe085c3",
@@ -2705,7 +2812,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-26T10:48:58.354417+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "6022290dcf0d26518e78",
@@ -2725,7 +2832,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-26T10:48:58.354417+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     },
     {
       "id": "11dad21879648509652d",
@@ -2745,47 +2852,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
-    },
-    {
-      "id": "563348e81d3b386da50b",
-      "competitor_id": "phenom",
-      "competitor": "Phenom",
-      "group": "core",
-      "title": "Phenom Positioned as Strategic Leader in Fosway 9-Grid™ for Talent Acquisition Sixth Consecutive Year - Business Wire",
-      "summary": "Phenom Positioned as Strategic Leader in Fosway 9-Grid™ for Talent Acquisition Sixth Consecutive Year Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT1NpSC1RYWRiYU5JY2dyUFlpOGcxbDF3Z0JJam5hcWxrVlVwV3RQV0dNMHJDYmpBVVdqblJaZWtuc0JfSlFTV2J0WHVBTFNRNWhCWlI0ZnhZc2RSelJiWnh6MG9nZEx2anJ3TlNzMTQ5UEg4clFlanRVdU1HQ045aHFlZVlEU2JwcVJCdEpvZWdjWFJKMUZ3endXZ3RORTA0VGZiV256dUhrbkJhUklIenZQV25HYi1aQnVhRkVUQkIyb0FNcU4zYXFIYndwM1ZIWmV6SVI2X05CVVdvRWloa1RrczJsMm10WmJUeEpR?oc=5",
-      "publisher": "Business Wire",
-      "published_at": "2026-06-02T07:00:00+00:00",
-      "signal_types": [
-        "general_competitor_news"
-      ],
-      "source_type": "Google News RSS discovery",
-      "verification_status": "unverified",
-      "review_status": "pending",
-      "matched_term": "Phenom",
-      "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
-    },
-    {
-      "id": "c31a9728d7a08b4c9757",
-      "competitor_id": "phenom",
-      "competitor": "Phenom",
-      "group": "core",
-      "title": "Phenom Maddi Gordon's breakout drag racing season highlights young talent - NHRA",
-      "summary": "Phenom Maddi Gordon's breakout drag racing season highlights young talent NHRA",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeXRlZmtJTHNnVzdUMjlqeTJwbDNaOG16emVCWmI0UGJDb0lYam8yUENnSWVqNEFBM09FVkN1TlhXbmtmSllxa0djUnRKWVEtM0RlSWF5ZU9qODNnbmVRVEVjSUZfYWN0a0cwN1RGcHo4R2hZZGF5dkpROFVBQTVCTVZ6UGVBTEhMamUwbWw3Qk5FLTZ0cUdhTTRaM05lRnNFcXlESGhTZ0xxQQ?oc=5",
-      "publisher": "NHRA",
-      "published_at": "2026-06-02T07:00:00+00:00",
-      "signal_types": [
-        "general_competitor_news"
-      ],
-      "source_type": "Google News RSS discovery",
-      "verification_status": "unverified",
-      "review_status": "pending",
-      "matched_term": "Phenom",
-      "first_seen_at": "2026-11-14T08:55:47.416561+00:00",
-      "last_seen_at": "2026-11-15T09:16:58.019595+00:00"
+      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
     }
   ]
 }
