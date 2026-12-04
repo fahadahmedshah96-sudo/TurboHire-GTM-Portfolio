@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-03T00:21:47.417883+00:00",
+  "refreshed_at": "2026-12-04T03:06:37.669866+00:00",
   "source_note": "Google News RSS is used for discovery. Items older than 180 days and results without a configured competitor-name match are excluded. Verify important signals through an official source or credible publication.",
   "feed_errors": [],
   "filter_summary": {
@@ -7,11 +7,49 @@
     "dropped_old_existing_items": 0,
     "dropped_existing_items_without_valid_dates": 0,
     "dropped_unmatched_existing_items": 0,
-    "skipped_old_feed_items": 254,
-    "skipped_unmatched_feed_items": 119,
+    "skipped_old_feed_items": 177,
+    "skipped_unmatched_feed_items": 89,
     "skipped_feed_items_with_invalid_dates": 0
   },
   "items": [
+    {
+      "id": "080224ded9d682674bb4",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "ComfortDelGro transforms finance, operations, and workforce management with SAP solutions - FutureCIO",
+      "summary": "ComfortDelGro transforms finance, operations, and workforce management with SAP solutions FutureCIO",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkJQSmhTb3BvcWdTY1I3YnZOdi1LWTJLZThieHFyX2xpMWRsRlFVLTFpZU9GblhWZi02cmpZeEktMzZENXZhNU5DN2lBaUtTTk9zWHlKYUY3T0ZaQnNmUFBCM3JwNHMtWGFWTlNFVHdDa2hfZFVpeXRxVFIwa0RTVEwtM3plcURESDdsNUtFMUE4dkMyV3FZVFB6b2J1dXlzc0VGQmhIVFQwcTg1STRXTg?oc=5",
+      "publisher": "FutureCIO",
+      "published_at": "2026-12-04T03:03:44+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-12-04T03:06:37.669866+00:00"
+    },
+    {
+      "id": "6aef0d604e8ba6b19dde",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "Danilee Capital invests in SAP staffing solutions company Addmore - PEI Private Equity",
+      "summary": "Danilee Capital invests in SAP staffing solutions company Addmore PEI Private Equity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWFNSQVFrVjJaV0FlS1dsemQ0bE1fVnZZNWFYc19qb2NzSE04aE5zcXFIN3VZendOU2p6ZV90dEpVYjNmV0FWMlRZUkVGbU9yaTVqZWdPUVF0SFpvbDN4WjROMk15UEtud3VRQXl1V3pNNjZnODVuclphMEhBWmxOZGJPVVI2cjlWcU1hY0RacGcxZlJZTm5OblhOQ29wbDI5MFlv?oc=5",
+      "publisher": "PEI Private Equity",
+      "published_at": "2026-12-01T12:06:02+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-12-04T03:06:37.669866+00:00"
+    },
     {
       "id": "6334401f5b9ae7d6dc75",
       "competitor_id": "sap_smartrecruiters",
@@ -67,7 +105,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "SAP",
-      "first_seen_at": "2026-12-01T19:10:05.388918+00:00"
+      "first_seen_at": "2026-12-01T19:10:05.388918+00:00",
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "e227f62313ae177f917e",
@@ -87,7 +126,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-30T11:30:05.596385+00:00",
-      "last_seen_at": "2026-12-01T19:10:05.388918+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "b7bc202fa56dc879b2b3",
@@ -107,7 +146,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-12-01T19:10:05.388918+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "7366d38c4950046de85a",
@@ -127,7 +166,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-29T10:16:54.675135+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "4b4494e0ebddb9191d52",
@@ -207,7 +246,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-28T10:19:12.324257+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "882566bade3c40dd31db",
@@ -265,7 +304,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "SAP",
-      "first_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "first_seen_at": "2026-11-30T11:30:05.596385+00:00",
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "46c29db123d46405e1eb",
@@ -356,7 +396,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-25T11:12:35.148192+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "de28d0acfaaaae2db4e5",
@@ -376,7 +416,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "15fafed7d74d200271a3",
@@ -533,7 +573,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-18T10:04:38.803070+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "11294e25ec0a6f232f15",
@@ -613,7 +653,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "e22cf4a64e84bc57faa6",
@@ -653,7 +693,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "515024661c9d82a636ea",
@@ -673,7 +713,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-20T09:58:23.790175+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "5f4bc52891238993bca2",
@@ -693,7 +733,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-17T10:40:14.886490+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "565bd65b68b8096b9029",
@@ -744,7 +784,7 @@
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRzU2YXBMNmlNd19jbk1ScmFCdjRfa1JadmVuM3E0YXdzbUwwa3RyS3VLVTdBUFBYQ1lya2JTOVdrQm5GWGNFSzZxVDRoOHF5cnVhRFg5Zzcxa0tjMmktOFF6VVI4eUd2TlBLN1hkQlBZR25GckNhTWZMTndZaldmZEFYTXRhOTh1eVdjenk2dk9xN1RwMEp3bER3b3VnYWNYdlo1QWJsdVlkVGpVNER0TURYTkxQT25Ua3JhakRXWmhWYlAwUDIxLXVkcHM4ZVptcFpyN3F4M05HNjhEQWRZTjZDeGlMSmRoVDdubkh4dDQyME9OMXJWSkRDWEg3TXJVREk40gGDAkFVX3lxTE9HNTZhcEw2aU13X2NuTVJyYUJ2NF9rUlp2ZW4zcTRhd3NtTDBrdHJLdUtVN0FQUFhDWXJrYlM5V2tCbkZYY0VLNnFUNGg4cXlydWFEWDlnNzFrS2MyaS04UXpVUjh5R3ZOUEs3WGRCUFlHbkZyQ2FNZkxOd1lqV2ZkQVhNdGE5OHV5V2N6eTZ2T3E3VHAwSndsRHdvdWdhY1h2WjVBYmx1WWRUalU0RHRNRFhOTFBPblRrcmFqRFdaaFZiUDBQMjEtdWRwczhlWm1wWnI3cXgzTkc2OERBZFlONkN4aUxKZGhUN25uSHh0NDIwT04xclZKRENYSDdNclVESTg?oc=5"
         }
       ],
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "4d7384245a0ead51216e",
@@ -968,7 +1008,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "821d6c9d0e18c2abde91",
@@ -1008,7 +1048,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "f213745617b2e7b63c7a",
@@ -1028,7 +1068,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-14T08:55:47.416561+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "a2e8a8a75ce5cb33535a",
@@ -1088,7 +1128,7 @@
       "review_status": "pending",
       "first_seen_at": "2026-11-12T12:20:47.223095+00:00",
       "matched_term": "Eightfold",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "f7ccef44a47a3b20ee4c",
@@ -1187,7 +1227,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "d7d4089280acf25dfe2f",
@@ -1305,7 +1345,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "e29c08f9e4aa8aa39064",
@@ -1502,7 +1542,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "SAP",
-      "first_seen_at": "2026-11-23T10:41:37.085738+00:00"
+      "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "a24cf68582d968222774",
@@ -1542,7 +1583,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "e8b0a07b2af372fb623e",
@@ -1562,7 +1603,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "e1810c672807468a3263",
@@ -1582,7 +1623,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "28bea714c9995393b730",
@@ -1602,7 +1643,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "0975e30a1b3b172dd68b",
@@ -1622,7 +1663,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "0097f1899321639e7b2f",
@@ -1642,7 +1683,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "cee6caf59d229ddfd07b",
@@ -1682,7 +1723,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "8ee80bb93f4f0a54a93d",
@@ -1702,7 +1743,64 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
+    },
+    {
+      "id": "30b76cb9d5e3be5cc65d",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "SAP to acquire workforce data firm TechWolf - Reuters",
+      "summary": "SAP to acquire workforce data firm TechWolf Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaGc4eU9vMjVLaTlOUldnZmZaV0ZNdEhaMUpNSVFHWVVaekZaWW04V04zLTJjSHNjVVlBUl9VRlJLZmhsMW1tMUcxMTZqWGFialUyNFBxcWR3ZXpJR0ZhS1p5NW9fUHZ5LTY3Y1ZjR2w4MUpfRkFsemJkUkNReE9GT2hZMU14eVZCTlhZOFBB?oc=5",
+      "publisher": "Reuters",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "signal_types": [
+        "acquisitions_and_mergers"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-12-04T03:06:37.669866+00:00"
+    },
+    {
+      "id": "1ecfb37e95a93774d2d6",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "SAP plans to acquire TechWolf to support its 'talent and work intelligence strategy' - Seeking Alpha",
+      "summary": "SAP plans to acquire TechWolf to support its 'talent and work intelligence strategy' Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcHVGb1RVUEtYQnBFSzQ4ZnNFRjFuTHVmZUhQeGVHX08taDA1ZFdWZTRON2ZzeUd0dzZ3cjB3aE54TkJseVhpWTlGd19Nb0NiZlNsUTNhYk5vUlJIem02a1duN2VpMGlTQ1ZMN210dXNwZm1RaHJKMTJWZ0llYWd2OUZOMVJrNVlSbFBWV3JXd1h3NWRYazJhb3F6OWRWRjF3NlJJcVVGeUJxZkFwN2g0Uk1zOVdfazc0OGpWWQ?oc=5",
+      "publisher": "Seeking Alpha",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "signal_types": [
+        "acquisitions_and_mergers"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-12-04T03:06:37.669866+00:00"
+    },
+    {
+      "id": "94f9ebc7d5518e4cdb55",
+      "competitor_id": "sap_smartrecruiters",
+      "competitor": "SAP / SmartRecruiters",
+      "group": "adjacent",
+      "title": "SAP plans to acquire TechWolf to support its 'talent and work intelligence strategy' - TradingView",
+      "summary": "SAP plans to acquire TechWolf to support its 'talent and work intelligence strategy' TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbFZ0Z2tfcmREYi1qb3hmVUFLdVdTdno0cF9qZGJpamNuRFNpS0N1WGxUZG5zUnJDaHdjbFlyeC1fUUJnUkg3SmtxYXkzLXhvZUNoVnRSakNidnM0YTdmMThoaFNncFM5YU0xb200R0dmM2MwZ3NTMHlIa2ZBT2JlclFYTHAxLXRtTHZHd1o5Q1UtQXBCM3RtSUVVNjhWekh3OEZkRldoblZFSTJpOXVZZEJuaUhfM19ERnI4Wml2TWx3TXBQdjVjVWpGTURPR1RaZFRkMVZnSTg2TEtsX1E?oc=5",
+      "publisher": "TradingView",
+      "published_at": "2026-10-06T07:00:00+00:00",
+      "signal_types": [
+        "acquisitions_and_mergers"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "SAP",
+      "first_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "d5f47cb7baf04063d4e8",
@@ -1822,7 +1920,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-24T12:24:41.743667+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "f0dbca053af07c03f79e",
@@ -1882,7 +1980,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "740e5a4ed579d645e561",
@@ -1922,7 +2020,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-16T09:34:08.356937+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "cbcb81842a73dd1f13a2",
@@ -2067,7 +2165,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "f0102cf7a1c46fd3ed43",
@@ -2107,7 +2205,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "413cab48e6f6a1244d1a",
@@ -2167,7 +2265,7 @@
       "review_status": "pending",
       "first_seen_at": "2026-11-12T12:20:47.223095+00:00",
       "matched_term": "RippleHire",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "4486fdfedc51d5cd9c0b",
@@ -2247,7 +2345,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-29T10:16:54.675135+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "845b859824d9a9f8d696",
@@ -2327,7 +2425,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "13e01c9bebc3200a232a",
@@ -2387,7 +2485,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "49fe03fac62298bd2092",
@@ -2465,7 +2563,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "SmartRecruiters",
-      "first_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "c561fa5604254df1a897",
@@ -2505,7 +2604,7 @@
       "review_status": "pending",
       "matched_term": "Zappyhire",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00",
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00",
       "additional_sources": [
         {
           "title": "81% of Enterprise Hiring Teams Have Adopted AI, Finds Zappyhire's Enterprise Hiring Trends & AI Adoption Report 2026 - ANI News",
@@ -2552,7 +2651,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "2041ee1aa31ecfa65f44",
@@ -2612,7 +2711,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "a9ca2bdb5b7a228ff63a",
@@ -2672,7 +2771,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "134a802d3d71fc117afe",
@@ -2692,7 +2791,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "9cd2b5d753c3fa0bfc21",
@@ -2712,17 +2811,17 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-30T11:30:05.596385+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "c0cf7822edc669bea62b",
       "competitor_id": "sap_smartrecruiters",
       "competitor": "SAP / SmartRecruiters",
       "group": "adjacent",
-      "title": "SAP Cuts Back Hiring, Travel to Fund ‘Significant’ AI Push - Bloomberg",
-      "summary": "SAP Cuts Back Hiring, Travel to Fund ‘Significant’ AI Push Bloomberg",
+      "title": "SAP Cuts Back Hiring, Travel to Fund ‘Significant’ AI Push - Bloomberg.com",
+      "summary": "SAP Cuts Back Hiring, Travel to Fund ‘Significant’ AI Push Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnlmeXcxRzBJYkFGeVQ5a2xlTktIR2FhWkhtQUExOTY3M0RFaUxZQjR5UUt6czFjRURtaDFWang1T3Y4VVQ0V1MzUHBNVWRGYW9mM3gzM3lxOThBZHY2SGZnZi02WmZjOF9MXy1GTklMRmU3YUtXaFpNb1NXOXlLV1VjQWJYM3ZHaWJsbHo2YTBFaWVzb19ESVJCVTNnaWhROF9UUHhpMGwxUQ?oc=5",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "published_at": "2026-07-02T07:00:00+00:00",
       "signal_types": [
         "general_competitor_news"
@@ -2732,7 +2831,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-27T10:47:45.619448+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "55b6a07423e840b0a99a",
@@ -2752,7 +2851,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "dc830121e578cc79564a",
@@ -2772,7 +2871,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-11-24T12:24:41.743667+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "d2ee83bde4654055cfa2",
@@ -2872,7 +2971,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "95a069256ade1c5ca000",
@@ -2972,7 +3071,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "c01f6e68a9a58255223a",
@@ -3052,7 +3151,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-24T12:24:41.743667+00:00",
-      "last_seen_at": "2026-11-28T10:19:12.324257+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "2b62037e7cdc6ef225bd",
@@ -3072,7 +3171,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
+      "last_seen_at": "2026-12-04T03:06:37.669866+00:00"
     },
     {
       "id": "cbf04d0a0d71cfe085c3",
