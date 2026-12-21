@@ -1,17 +1,36 @@
 {
-  "refreshed_at": "2026-12-20T07:59:57.188288+00:00",
+  "refreshed_at": "2026-12-21T08:48:19.996182+00:00",
   "source_note": "Google News RSS is used for discovery. Items older than 180 days and results without a configured competitor-name match are excluded. Verify important signals through an official source or credible publication.",
   "feed_errors": [],
   "filter_summary": {
     "retention_days": 180,
-    "dropped_old_existing_items": 5,
+    "dropped_old_existing_items": 0,
     "dropped_existing_items_without_valid_dates": 0,
     "dropped_unmatched_existing_items": 0,
-    "skipped_old_feed_items": 291,
-    "skipped_unmatched_feed_items": 170,
+    "skipped_old_feed_items": 300,
+    "skipped_unmatched_feed_items": 169,
     "skipped_feed_items_with_invalid_dates": 0
   },
   "items": [
+    {
+      "id": "931f061de4f5d9c27eb4",
+      "competitor_id": "workday_paradox",
+      "competitor": "Workday / Paradox",
+      "group": "core",
+      "title": "Paradox Mastermind Expands Its Focus on Business Acquisition Training for French Entrepreneurs and Investors - The Manila Times",
+      "summary": "Paradox Mastermind Expands Its Focus on Business Acquisition Training for French Entrepreneurs and Investors The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS2d4bTN0LTJsSkpHUi02Qk5IT2Y2SW5KYkhlbGFVLW91ZkRrc3Jib3Q2UnppZXJITFZpYll1dEtGaGsyWUZtOUF2eXJHdGtVamotcDBuSkNZd2Nmck9peFlIRndvREtNRHZQdFEybnVsWm8wYlZTQjFxcTBFRDVvUjdFcTFMZlRfS3lxVjV6RlhGSDMwRG81T3pvS3dvRzI5VU1SZmpucUZsbXhlNFVjOGdtS3k1ZWFyUTJuTldEajdnd2N2WGY1aDZxS25DR3Z0TzI4ZXpyVUdoS0ZVZG82Sm84bGZhb3BLSjNydlJnQlE3Z3BMYmdKb1FmYk9SSWRmUVNCSWpXdktyWUF4djRv0gGUAkFVX3lxTE55SnJpMmFPTW9rdE85SWotcF9veHVJSEhiMGdNSlFtOVZiY1BDVjhJZ05XRmF6cjJFU3NrRVVwWThuV1hTV055NC1UWlFYUnl6a3lIZXpwZlN1aU9pSTZrakRQR09aTWhpWTNqUS1qMEF1bG5IbWc2bE9ISHJ3a2IxbnpWVFgtdEx2eGdoYjk5ZFBYLTZQRzNkSWZ4MC1GZ2pJc2dZVFNOUDUzeHdTYWpvTl9HUmg1Mk94THo1YkN2aVJYRk5BdW1kYTNiOVVmVDdjc1VTU0JyalVLY0U5NEJyQXI3NXBCVGU1NjZHRVp6R2VYLTk0by1UaldkM2I5X2lwakhjMmhGY3B0Tkstd0Q4Njg3Wg?oc=5",
+      "publisher": "The Manila Times",
+      "published_at": "2026-12-20T16:25:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Paradox",
+      "first_seen_at": "2026-12-21T08:48:19.996182+00:00"
+    },
     {
       "id": "de28d0acfaaaae2db4e5",
       "competitor_id": "sap_smartrecruiters",
@@ -30,7 +49,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e4363d14b11c153e7b5a",
@@ -50,7 +69,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-12-19T07:49:37.839987+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "f776691a6a12533df821",
@@ -70,7 +89,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-12-19T07:49:37.839987+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "cc9ba7933e55775e71c1",
@@ -206,7 +225,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-12-17T08:22:09.630539+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "23ac69a09ca3073c0d84",
@@ -226,7 +245,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-12-19T07:49:37.839987+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "2388ac9eef63d1a33736",
@@ -246,7 +265,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-12-14T17:18:19.609943+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "dc5e8eb85a5e70888723",
@@ -352,7 +371,8 @@
           "publisher": "myRepublica",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXZtMkE4SzVaWkFwaXVrT0pPcHpKcWFiUmRCYWlFTVRLQUtnWTM5YWh3SUN6Vmk4eW8tMXlDaC1mMjJrLVRERUFpMFJCMEgwQW5KYzc3WE9JYlJxZUhfczNPaWVsSzlfUlRQOVpkRnBLTTFjMmtyWTRKNGdOTkVQU2YySDFKb1U?oc=5"
         }
-      ]
+      ],
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "3ec6328c519e72f86d48",
@@ -463,7 +483,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-12-04T03:06:37.669866+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "6334401f5b9ae7d6dc75",
@@ -541,7 +561,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-12-01T19:10:05.388918+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e227f62313ae177f917e",
@@ -581,7 +601,27 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-29T10:16:54.675135+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
+    },
+    {
+      "id": "4e53f186a40d1a48775b",
+      "competitor_id": "eightfold",
+      "competitor": "Eightfold",
+      "group": "adjacent",
+      "title": "Infosys H-1B approvals jump nearly eightfold to 2,088 in US in FY26; Texas may roll back hiring curbs - Business Today",
+      "summary": "Infosys H-1B approvals jump nearly eightfold to 2,088 in US in FY26; Texas may roll back hiring curbs Business Today",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT2VFSmhlaUhTM3IybTU2WmNvRnVNNzNwSVMwOW0xVFZvRWZ6MG16WWs1RTRVVTh0eWVxOEUwQXNRS3ctUGtBWTJOeDVGT1dlNlRDZm9BX2YzZ25oYlo1SDNmb091RTZVZXRnRjFjTWs1S0hjdnFSd2xrY29fWGNZeFlqclhadjh5bzFES0ZJZkh3UWVpWFlfVHVGN1Z2LWxjUjhBVEtYOWc4NWFpcjU5am5XNjdVYVR6SF9KbndUeVlGVEprbW5zQzd5dnVoZGZkSGlWbnY0S0ExdWhwSUlmV3BibWtPV1JrQ2Ntc2NiM2NYS1XSAfgBQVVfeXFMTXJKUUItZWFWYndUclM4V0J6eV9hRmpTSWRiZnhuSEJEc1M0NHdIeF90clNpR1dERHJmOElFQ0dLR08tVUVCSVlEVGFDVmJGNzlCdld2SDJIRUl3UjlMbGZHUkVWZExld3ZzNjlsb0VlSTg5YS1yTkVybEs4TE5VeW14RlM1MXk3TW9QWUVxUGZxUk9OX3RvdlJnSTUwR1VsY1pXVEdtRWc4TGZGT2lpczd4SHVuNW44X0U4Q2NzUGo1OXZxSTBzVEJ5c0tsYmQyQkJXMWFzV091VW10RzFPRHlTcUZKVFMwd1d0cnY0NGlPNndHcl91ZUo?oc=5",
+      "publisher": "Business Today",
+      "published_at": "2026-11-29T08:00:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Eightfold",
+      "first_seen_at": "2026-12-12T16:50:01.288849+00:00",
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "4b4494e0ebddb9191d52",
@@ -602,26 +642,6 @@
       "matched_term": "SAP",
       "first_seen_at": "2026-12-01T19:10:05.388918+00:00",
       "last_seen_at": "2026-12-03T00:21:47.417883+00:00"
-    },
-    {
-      "id": "4e53f186a40d1a48775b",
-      "competitor_id": "eightfold",
-      "competitor": "Eightfold",
-      "group": "adjacent",
-      "title": "Infosys H-1B approvals jump nearly eightfold to 2,088 in US in FY26; Texas may roll back hiring curbs - Business Today",
-      "summary": "Infosys H-1B approvals jump nearly eightfold to 2,088 in US in FY26; Texas may roll back hiring curbs Business Today",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQT2VFSmhlaUhTM3IybTU2WmNvRnVNNzNwSVMwOW0xVFZvRWZ6MG16WWs1RTRVVTh0eWVxOEUwQXNRS3ctUGtBWTJOeDVGT1dlNlRDZm9BX2YzZ25oYlo1SDNmb091RTZVZXRnRjFjTWs1S0hjdnFSd2xrY29fWGNZeFlqclhadjh5bzFES0ZJZkh3UWVpWFlfVHVGN1Z2LWxjUjhBVEtYOWc4NWFpcjU5am5XNjdVYVR6SF9KbndUeVlGVEprbW5zQzd5dnVoZGZkSGlWbnY0S0ExdWhwSUlmV3BibWtPV1JrQ2Ntc2NiM2NYS1XSAfgBQVVfeXFMTXJKUUItZWFWYndUclM4V0J6eV9hRmpTSWRiZnhuSEJEc1M0NHdIeF90clNpR1dERHJmOElFQ0dLR08tVUVCSVlEVGFDVmJGNzlCdld2SDJIRUl3UjlMbGZHUkVWZExld3ZzNjlsb0VlSTg5YS1yTkVybEs4TE5VeW14RlM1MXk3TW9QWUVxUGZxUk9OX3RvdlJnSTUwR1VsY1pXVEdtRWc4TGZGT2lpczd4SHVuNW44X0U4Q2NzUGo1OXZxSTBzVEJ5c0tsYmQyQkJXMWFzV091VW10RzFPRHlTcUZKVFMwd1d0cnY0NGlPNndHcl91ZUo?oc=5",
-      "publisher": "Business Today",
-      "published_at": "2026-11-28T20:10:05+00:00",
-      "signal_types": [
-        "general_competitor_news"
-      ],
-      "source_type": "Google News RSS discovery",
-      "verification_status": "unverified",
-      "review_status": "pending",
-      "matched_term": "Eightfold",
-      "first_seen_at": "2026-12-12T16:50:01.288849+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
     },
     {
       "id": "e2f698f90d2af45542ee",
@@ -661,7 +681,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-28T10:19:12.324257+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00",
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00",
       "additional_sources": [
         {
           "title": "Infosys sees eightfold jump in US H-1B approvals to 2,088 in FY26 as Texas plans to lift hiring curbs: Report - The Economic Times",
@@ -748,7 +768,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-12-01T19:10:05.388918+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "882566bade3c40dd31db",
@@ -768,7 +788,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "a0e2f3a6eeb37dd45462",
@@ -861,7 +881,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-25T11:12:35.148192+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "15fafed7d74d200271a3",
@@ -900,7 +920,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-19T10:16:09.099968+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "5b1181ac8fcf05b760b0",
@@ -1038,7 +1058,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-19T10:16:09.099968+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "ef0f79607d18b001c0b6",
@@ -1058,7 +1078,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-18T10:04:38.803070+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "3801d76ea40539700670",
@@ -1118,7 +1138,7 @@
       "review_status": "pending",
       "matched_term": "Fountain",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "2cfe3c573c5c54c02824",
@@ -1138,7 +1158,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "515024661c9d82a636ea",
@@ -1158,7 +1178,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-20T09:58:23.790175+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "5f4bc52891238993bca2",
@@ -1178,7 +1198,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-17T10:40:14.886490+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "565bd65b68b8096b9029",
@@ -1296,7 +1316,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-16T09:34:08.356937+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "fabc1677f47601ed4c18",
@@ -1434,7 +1454,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-12-06T10:17:41.560996+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "1c1b9bf634f0e0eada6d",
@@ -1513,7 +1533,26 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
+    },
+    {
+      "id": "fb73bcbf9c44c651c8dd",
+      "competitor_id": "workday_paradox",
+      "competitor": "Workday / Paradox",
+      "group": "core",
+      "title": "Africa’s $3.08bn investment paradox: more fund capital, fewer startup deals - Business News Nigeria",
+      "summary": "Africa’s $3.08bn investment paradox: more fund capital, fewer startup deals Business News Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDA5ZGlyWnJBN0tFenh1cDJRbmdIa2VqZ3E3QWlHQ0VVcFdGcDdyVjh1NV9jX2QxZkhPRnhFZTZsUkFPeWstcWVFZEx1QnY4LUFENzZJaG5xY0hKMnNGeHJPVXZicmhucGpJTkU2blM5UVNOZUJJRkNMZXpQMTdUX3pUY25LX2lkandLSEpOMWxpaHE0UTVHZDhIWUY5dVRTUmVTQkhLMmtnQzJzZWtqeHRaSFc?oc=5",
+      "publisher": "Business News Nigeria",
+      "published_at": "2026-11-03T08:00:00+00:00",
+      "signal_types": [
+        "general_competitor_news"
+      ],
+      "source_type": "Google News RSS discovery",
+      "verification_status": "unverified",
+      "review_status": "pending",
+      "matched_term": "Paradox",
+      "first_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "f213745617b2e7b63c7a",
@@ -1553,7 +1592,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-24T12:24:41.743667+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "fb5f9f1ead92c6e3e3c5",
@@ -1593,7 +1632,7 @@
       "review_status": "pending",
       "first_seen_at": "2026-11-12T12:20:47.223095+00:00",
       "matched_term": "Eightfold",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "f7ccef44a47a3b20ee4c",
@@ -1613,7 +1652,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "10070686bb12ed6c45aa",
@@ -1633,7 +1672,7 @@
       "review_status": "pending",
       "matched_term": "Workstream",
       "first_seen_at": "2026-11-30T11:30:05.596385+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "0092432d033849d4ef58",
@@ -1653,7 +1692,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "89a1845f10ee7ed01eff",
@@ -1673,7 +1712,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-12-05T10:37:33.965152+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "501a17593c5bb4c938b1",
@@ -1693,7 +1732,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "72670a984b6d05d0e4e9",
@@ -1713,7 +1752,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "d7d4089280acf25dfe2f",
@@ -1791,7 +1830,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-24T12:24:41.743667+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "8a9142a798f0d736b8f2",
@@ -1811,7 +1850,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "85be582165850df1ab1b",
@@ -1831,7 +1870,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e29c08f9e4aa8aa39064",
@@ -1851,7 +1890,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "1a01e2a429b45f077a74",
@@ -1871,7 +1910,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "3d4ae28d8bddec7e1ad9",
@@ -1951,7 +1990,7 @@
       "review_status": "pending",
       "first_seen_at": "2026-11-12T12:20:47.223095+00:00",
       "matched_term": "Eightfold",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "d34933c4929a4f334d57",
@@ -1990,7 +2029,7 @@
       "review_status": "pending",
       "matched_term": "Phenom",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "3bafdd416ae4b67e00ce",
@@ -2050,7 +2089,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-28T10:19:12.324257+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "2d8765797bd6dd00fe72",
@@ -2070,7 +2109,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-19T07:49:37.839987+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e8b0a07b2af372fb623e",
@@ -2090,7 +2129,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e1810c672807468a3263",
@@ -2110,7 +2149,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "28bea714c9995393b730",
@@ -2150,7 +2189,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "0097f1899321639e7b2f",
@@ -2170,7 +2209,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "cee6caf59d229ddfd07b",
@@ -2230,7 +2269,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "30b76cb9d5e3be5cc65d",
@@ -2270,7 +2309,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-12-04T03:06:37.669866+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "94f9ebc7d5518e4cdb55",
@@ -2389,7 +2428,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-29T10:16:54.675135+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "2bb63a20c52425d49f38",
@@ -2408,7 +2447,8 @@
       "verification_status": "unverified",
       "review_status": "pending",
       "matched_term": "Workday",
-      "first_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "first_seen_at": "2026-12-20T07:59:57.188288+00:00",
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "50fdda7cf7b68e798e31",
@@ -2468,7 +2508,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "c4c080f08415ee7d6a7c",
@@ -2548,7 +2588,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "e4c03eb0275003ece8a2",
@@ -2568,7 +2608,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "740e5a4ed579d645e561",
@@ -2734,7 +2774,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "705b81eeb931e2f4253f",
@@ -2774,7 +2814,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "f0102cf7a1c46fd3ed43",
@@ -2794,7 +2834,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "087e142e0bc6929b43bc",
@@ -2814,7 +2854,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "413cab48e6f6a1244d1a",
@@ -2834,7 +2874,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-29T10:16:54.675135+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "7bba4631b965ec60197f",
@@ -2894,7 +2934,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-12-05T10:37:33.965152+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "904522d8f318c85aa201",
@@ -2954,7 +2994,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "26ec318228ac8e071d8b",
@@ -2974,7 +3014,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "1639710f3fa090552fab",
@@ -3014,7 +3054,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-18T08:08:03.710225+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "f924b6c3e6b3b3a1414a",
@@ -3034,7 +3074,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-18T08:30:29.364336+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "b4f64ea9dbc1880dbf14",
@@ -3094,7 +3134,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "508fa78bc9f3bb44507f",
@@ -3114,7 +3154,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "49fe03fac62298bd2092",
@@ -3134,7 +3174,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "892cd5c151c191babd72",
@@ -3154,7 +3194,7 @@
       "review_status": "pending",
       "matched_term": "Fountain",
       "first_seen_at": "2026-11-25T11:12:35.148192+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "0c4a7b817f476e3055b2",
@@ -3214,7 +3254,7 @@
       "review_status": "pending",
       "matched_term": "SmartRecruiters",
       "first_seen_at": "2026-11-27T10:47:45.619448+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "c561fa5604254df1a897",
@@ -3254,7 +3294,7 @@
       "review_status": "pending",
       "matched_term": "Zappyhire",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00",
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00",
       "additional_sources": [
         {
           "title": "81% of Enterprise Hiring Teams Have Adopted AI, Finds Zappyhire's Enterprise Hiring Trends & AI Adoption Report 2026 - ANI News",
@@ -3301,7 +3341,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "ea30c487bd7352af2fce",
@@ -3321,7 +3361,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-12-18T08:08:03.710225+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "2041ee1aa31ecfa65f44",
@@ -3341,7 +3381,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "3c8dd79b33a26ff50e6c",
@@ -3408,7 +3448,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "95fa42c6cb606b0a67a8",
@@ -3428,7 +3468,7 @@
       "review_status": "pending",
       "matched_term": "Workday",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "77161662e053b2a709b5",
@@ -3448,7 +3488,7 @@
       "review_status": "pending",
       "matched_term": "Eightfold",
       "first_seen_at": "2026-12-12T16:50:01.288849+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "874c8af8520ca3b3d779",
@@ -3488,7 +3528,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "134a802d3d71fc117afe",
@@ -3508,7 +3548,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "9cd2b5d753c3fa0bfc21",
@@ -3528,7 +3568,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "c0cf7822edc669bea62b",
@@ -3568,7 +3608,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "dc830121e578cc79564a",
@@ -3588,7 +3628,7 @@
       "review_status": "pending",
       "matched_term": "SAP",
       "first_seen_at": "2026-11-23T10:41:37.085738+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "d2ee83bde4654055cfa2",
@@ -3628,7 +3668,7 @@
       "review_status": "pending",
       "matched_term": "Fountain",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "02b62b683479f95bb592",
@@ -3668,7 +3708,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-21T09:42:49.887219+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     },
     {
       "id": "202125f21ca192dd5479",
@@ -3688,7 +3728,7 @@
       "review_status": "pending",
       "matched_term": "Paradox",
       "first_seen_at": "2026-11-12T13:53:34.266688+00:00",
-      "last_seen_at": "2026-12-20T07:59:57.188288+00:00"
+      "last_seen_at": "2026-12-21T08:48:19.996182+00:00"
     }
   ]
 }
